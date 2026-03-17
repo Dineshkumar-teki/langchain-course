@@ -9,7 +9,9 @@ dependencies = [
     "langchain-core>=1.2.14",
     "langchain-openai>=1.1.10",
     "langchain-tavily>=0.2.17",
+    "pydantic>=2.12.5",
     "python-dotenv>=1.2.1",
     "tavily>=1.1.0",
     "tavily-python>=0.7.21",
+    "typing>=3.10.0.0",
 ]
